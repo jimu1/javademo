@@ -1,0 +1,9 @@
+target/
+.idea/
+*.iml
+.DS_Store
+.claude/plugins/
+.claude/settings.json
+
+# SecGuard runtime data is stored outside the repository. The project-local
+# plugin package is intentionally retained for this test project.
