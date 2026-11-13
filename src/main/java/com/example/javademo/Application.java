@@ -1,10 +1,14 @@
 package com.example.javademo;
 
-public final class Application {
-    private Application() {
-    }
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.springframework.boot.context.properties.ConfigurationPropertiesScan;
+
+@SpringBootApplication
+@ConfigurationPropertiesScan
+public class Application {
 
     public static void main(String[] args) {
-        System.out.println("Java demo is ready for SecGuard testing.");
+        SpringApplication.run(Application.class, args);
     }
 }
